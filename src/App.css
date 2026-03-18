@@ -1,0 +1,61 @@
+body,html,#root{
+  background-color: white;
+  background-image:url(C:\Users\ELCOT\commision-web\agent-BB\src\download.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 25%;
+  margin: 0%;
+  border: 0%;
+  height: 100%;
+  width: 100%;
+}
+
+.header1{
+  color: white;
+  background-color: rgb(168, 30, 30);
+  display: flex;
+  justify-content: space-between;
+  padding-left: 10px;
+  cursor: pointer;
+}
+.header2{
+  display: flex;
+  gap: 20px;                     /* Space between phone and location */
+  font-size: 0.9rem;             /* Slightly smaller than the logo */
+  margin-right: 10px;
+}
+
+.Scriptbtn1{
+  background-color: rgb(168, 30, 30);
+  left: 30%;
+  right: 30%;
+  position: fixed;
+  padding: 30px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: rgb(255, 30, 30);
+  box-shadow: 0px 10px 10px rgb(131, 21, 21);
+  transform: matrix();
+  color: white;
+}
+.Scriptbtn5{
+display:flex;
+gap: 10%;
+}
+.Scriptbtn6{
+  border-style: solid;
+  border-color: white;
+  cursor: progress;
+}
+.Scriptbtn6:hover{
+  background-color: red;
+}
+.Scriptbtn7{
+  color: white;
+  display: inline;
+  margin-left: 25%;
+  margin-top: .5%;
+  border-style: solid;
+  border-color: red;
+  box-shadow:0px 10px 10px rgb(167, 19, 19);
+}
